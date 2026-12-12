@@ -16,5 +16,9 @@ Here are some ideas to get you started:
 -->
 
 
-![Top Langs](./profile/top-langs.svg)
+<p align="left">
+  <img src="./profile/stats.svg" height="170" />
+  <img src="./profile/top-langs.svg" height="170" />
+</p>
+
 
