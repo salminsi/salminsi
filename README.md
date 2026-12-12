@@ -27,8 +27,8 @@ Here are some ideas to get you started:
 
 <p align="left">
 <!--  <img src="./profile/stats.svg" height="170" /> -->
-  <img src="./profile/top-langs.svg" height="170" width="49%" />
+  <img src="./profile/top-langs.svg" height="170" width="49%" valign="top" />
+  
+![Top Langs](./profile/top-langs.svg) ![Repos](https://img.shields.io/badge/Repositorioita%20yhteensä-41-1e66f5?style=for-the-badge&labelColor=eff1f5)
 </p>
-
-![Repos](https://img.shields.io/badge/Repositorioita%20yhteensä-41-1e66f5?style=for-the-badge&labelColor=eff1f5)
 
