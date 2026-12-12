@@ -16,14 +16,14 @@ jobs:
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: stats
-          options: username=salminsi&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide=stars,prs&theme=catppuccin_latte
+          options: username=salminsi&show_icons=true&count_private=true&include_all_commits=true&hide_rank=true&hide=stars,prs&theme=catppuccin_latte&card_width=400
           path: profile/stats.svg
           token: ${{ secrets.STATS_TOKEN }}
       - name: Generate top languages card
         uses: readme-tools/github-readme-stats-action@v1
         with:
           card: top-langs
-          options: username=salminsi&layout=compact&theme=catppuccin_latte
+          options: username=salminsi&layout=compact&theme=catppuccin_latte&card_width=400
           path: profile/top-langs.svg
           token: ${{ secrets.STATS_TOKEN }}
       - name: Commit cards
