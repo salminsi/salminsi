@@ -16,13 +16,14 @@ Here are some ideas to get you started:
 -->
 
 <p align="left">
-  <a href="https://github.com/salminsi/robotframework-testing"><img src="https://vercel.app" /></a>
-  <a href="https://github.com/YKKOSET/Lippumyynti-ohjelma"><img src="https://vercel.app" /></a>
-  <a href="https://github.com/salminsi/shoppinglist"><img src="https://vercel.app" /></a>
-  <a href="https://github.com/salminsi/kayttokoirat"><img src="https://vercel.app" /></a>
-  <a href="https://github.com/salminsi/bookstore"><img src="https://vercel.app" /></a>
-  <a href="https://github.com/salminsi/kotitehtavat"><img src="https://vercel.app" /></a>
+  <a href="https://github.com/salminsi/robotframework-testing"><img src="https://github-stats-extended.vercel.app/api/pin/?username=salminsi&repo=robotframework-testing&theme=catppuccin_latte" /></a>
+  <a href="https://github.com/YKKOSET/Lippumyynti-ohjelma"><img src="https://github-stats-extended.vercel.app/api/pin/?username=YKKOSET&repo=Lippumyynti-ohjelma&show_owner=true&theme=catppuccin_latte" /></a>
+  <a href="https://github.com/salminsi/shoppinglist"><img src="https://github-stats-extended.vercel.app/api/pin/?username=salminsi&repo=shoppinglist&theme=catppuccin_latte" /></a>
+  <a href="https://github.com/salminsi/kayttokoirat"><img src="https://github-stats-extended.vercel.app/api/pin/?username=salminsi&repo=kayttokoirat&theme=catppuccin_latte" /></a>
+  <a href="https://github.com/salminsi/bookstore"><img src="https://github-stats-extended.vercel.app/api/pin/?username=salminsi&repo=bookstore&theme=catppuccin_latte" /></a>
+  <a href="https://github.com/salminsi/kotitehtavat"><img src="https://github-stats-extended.vercel.app/api/pin/?username=salminsi&repo=kotitehtavat&theme=catppuccin_latte" /></a>
 </p>
+
 
 <p align="left">
 <!--  <img src="./profile/stats.svg" height="170" /> -->
