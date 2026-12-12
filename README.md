@@ -30,4 +30,5 @@ Here are some ideas to get you started:
   <img src="./profile/top-langs.svg" height="170" width="49%" />
 </p>
 
+https://shields.io/badge/Repositorioita%20yhteensä-41-41b883?style=for-the-badge
 
