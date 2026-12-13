@@ -1,5 +1,5 @@
 ## Hi there 👋
-> *It's a great day to have a great day — and to learn something new.*
+> *It's a great day to have a great day - and to learn something new.*
 <!--
 **salminsi/salminsi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
