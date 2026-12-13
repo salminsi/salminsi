@@ -30,6 +30,6 @@ Here are some ideas to get you started:
 <p align="left">
 <!--  <img src="./profile/stats.svg" height="170" /> -->
   <img src="./profile/top-langs.svg" height="170" width="49%" valign="top" />
-  <img src="https://img.shields.io/badge/Total%20Repositories-41-179299?style=for-the-badge&labelColor=eff1f5" width="49%" valign="top" />
+  <img src="https://img.shields.io/badge/Total%20Repositories:-41-179299?style=for-the-badge&labelColor=eff1f5" valign="top" />
 </p>
 
